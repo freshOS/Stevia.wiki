@@ -2,7 +2,7 @@
 
 1. [View Hierarchy](#view-hierarchy)
 2. [Layout](https://github.com/freshOS/Stevia/wiki/Layout)
-  1. [Sizing](#sizing)
+  1. [Sizing](https://github.com/freshOS/Stevia/wiki/Layout#sizing)
   2. [Centering](#centering)
   3. [Filling](#filling)
   4. [Aligning](#aligning)
