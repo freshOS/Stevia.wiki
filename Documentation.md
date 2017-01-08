@@ -11,7 +11,7 @@
   7. [Vertical layout](https://github.com/freshOS/Stevia/wiki/Layout#vertical-layout)
   8. [Flexible Margins](https://github.com/freshOS/Stevia/wiki/Layout#flexible-margins)
   9. [Priorities](https://github.com/freshOS/Stevia/wiki/Layout#priorities)
-3. [Styling](#styling)
+3. [Styling](https://github.com/freshOS/Stevia/wiki/Styling)
 4. [Content](#content)
 5. [Button taps](#button-taps)
 6. [Changing constraints](#changing-constraints)
